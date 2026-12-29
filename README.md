@@ -206,21 +206,3 @@ go test ./...
 ```
 
 The [Makefile](Makefile) contains additional build helpers. The full developer workflow, including testing guidance, is in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). Test documentation is in [docs/TESTING_GUIDE.en.md](docs/TESTING_GUIDE.en.md).
-
-## Contributing
-
-Contributions are welcome. To propose a change:
-
-```bash
-# 1. Fork the repository on GitHub, then clone your fork
-git clone https://github.com/<your-username>/vaultline.git
-cd vaultline
-
-# 2. Create a topic branch
-git checkout -b my-change
-
-# 3
-
-<!-- opensourceads:start -->
-<a href="https://opensourceads.com/go/thaibao9915-beep/vaultline"><picture><source media="(max-width: 1011px)" srcset="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=stats&layout=mobile&strip=1" width="480"><source media="(max-width: 1199px)" srcset="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=stats&layout=wide&strip=1" width="100%"><img align="top" width="70.93%" alt="thaibao9915-beep/vaultline star, fork and clone history" src="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=stats&layout=side&strip=1"></picture></a><a href="https://opensourceads.com/go/thaibao9915-beep/vaultline"><picture><source media="(max-width: 1011px)" srcset="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=ad&layout=mobile&strip=1" width="480"><source media="(max-width: 1199px)" srcset="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=ad&layout=wide&strip=1" width="100%"><img align="top" width="29.06%" alt="thaibao9915-beep/vaultline sponsor" src="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=ad&layout=side&strip=1"></picture></a><a href="https://opensourceads.com"><picture><source media="(max-width: 1011px)" srcset="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=footer&layout=mobile&strip=1" width="480"><source media="(max-width: 1199px)" srcset="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=footer&layout=wide&strip=1" width="100%"><img align="top" width="100%" alt="Powered by OpenSourceAds" src="https://opensourceads.com/api/widget/thaibao9915-beep/vaultline/card.svg?theme=light&part=footer&layout=side&strip=1"></picture></a>
-<!-- opensourceads:end -->
